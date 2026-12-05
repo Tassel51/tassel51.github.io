@@ -10,13 +10,13 @@
                         <div class="figure d-none d-md-block text-center">
                             <img 
                                 src="{{ p.portrait_url | relative_url }}" 
-                                class="portrait-oval" 
+                                class="portrait-box" 
                                 data-toggle="tooltip" 
                                 data-placement="top" 
                                 title="{{ p.portrait_caption }}">
                         </div>
                         <div class="mb-3 d-md-none text-center">
-                            <img src="{{ p.portrait_url | relative_url }}" class="portrait-oval portrait-oval-sm" alt="Portrait">
+                            <img src="{{ p.portrait_url | relative_url }}" class="portrait-box portrait-box-sm" alt="Portrait">
                         </div>
                         {% endif %}
                     </div>
