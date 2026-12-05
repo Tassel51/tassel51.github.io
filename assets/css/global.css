@@ -234,7 +234,7 @@ html.lang-zh-pre [data-zh] { visibility: hidden; }
     display: block;
     width: 100%;
     max-width: 230px;
-    margin: 0 auto;
+    margin: 0 auto 18px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     object-position: 36% center;
