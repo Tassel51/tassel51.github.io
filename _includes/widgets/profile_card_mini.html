@@ -7,16 +7,17 @@
                     <div class="col">
                         {% if p.portrait_url %}
                         <!-- When the screen is wider than md, float the portrait on the right -->
-                        <div class="figure d-none d-md-block text-center">
-                            <img 
-                                src="{{ p.portrait_url | relative_url }}" 
-                                class="portrait-box" 
-                                data-toggle="tooltip" 
-                                data-placement="top" 
+                        <div class="figure d-none d-md-block text-center" style="display: block; width: 100%;">
+                            <img
+                                src="{{ p.portrait_url | relative_url }}"
+                                class="figure-img img-fluid portrait-box"
+                                style="display: block; width: 100%; max-width: 230px; margin: 0 auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 36% center; border-radius: 12px; border: 3px solid #fff; box-shadow: 0 8px 22px rgba(103,65,217,0.18), 0 2px 8px rgba(0,0,0,0.10);"
+                                data-toggle="tooltip"
+                                data-placement="top"
                                 title="{{ p.portrait_caption }}">
                         </div>
                         <div class="mb-3 d-md-none text-center">
-                            <img src="{{ p.portrait_url | relative_url }}" class="portrait-box portrait-box-sm" alt="Portrait">
+                            <img src="{{ p.portrait_url | relative_url }}" class="figure-img img-fluid portrait-box" style="display: block; width: 100%; max-width: 170px; margin: 0 auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 36% center; border-radius: 12px; border: 3px solid #fff; box-shadow: 0 8px 22px rgba(103,65,217,0.18), 0 2px 8px rgba(0,0,0,0.10);" alt="Portrait">
                         </div>
                         {% endif %}
                     </div>

@@ -228,20 +228,20 @@ html.lang-zh-pre [data-zh] { visibility: hidden; }
 
 /* 中文模式沿用站点默认字体，不额外覆盖（用户 2026-11-15 反馈仿宋/楷体不好看） */
 
-/* ===== 侧栏头像：竖向方形（矩形）裁剪 ===== */
+/* ===== 侧栏头像：正方形，尺寸与旧证件照一致 =====
+   关键尺寸同时以内联样式写在 img 上，避免 CSS 缓存未更新时图片按原尺寸撑破卡片 */
 .portrait-box {
     display: block;
-    width: 84%;
+    width: 100%;
     max-width: 230px;
     margin: 0 auto;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
     object-position: 36% center;
     border-radius: 12px;
     border: 3px solid #fff;
     box-shadow: 0 8px 22px rgba(103, 65, 217, 0.18), 0 2px 8px rgba(0, 0, 0, 0.10);
 }
-.portrait-box-sm {
-    width: 55%;
-    max-width: 190px;
+@media (max-width: 767.98px) {
+    .portrait-box { max-width: 170px; }
 }
